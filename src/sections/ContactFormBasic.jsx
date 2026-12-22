@@ -4,7 +4,7 @@ export default function ContactFormBasic() {
     const [status, setStatus] = useState('idle')
     const [error, setError] = useState('');
 
-    const endpoint = 'https://webhook.site/4900eef5-0f5f-4e5a-9952-5c0986372f14';
+    const endpoint = 'https://lab11.free.beeceptor.com';
 
 
     async function onSubmit(e) {
