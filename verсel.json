@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/echo/(.*)",
-      "destination": "https://postman-echo.com/$1"
+      "source": "/echo/:path*",
+      "destination": "https://postman-echo.com/:path*"
     }
   ]
 }
