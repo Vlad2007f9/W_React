@@ -9,7 +9,7 @@
     --brand:#7fb3ff;
     --brand-600:#6aa2f0;
     --brand-100:#17233b;
-    
+     --brand-meta: color-mix(in srgb, var(--surface) 92%, #fff 8%);
   }
 
   .sidebar { background: var(--surface); }
@@ -25,5 +25,16 @@
     border-radius: var(--radius-2);
     }
 
+}
 
+.app-theme-root[data-theme="dark"]{
+  --bg:#0b1020;
+  --surface:#101528;
+  --fg:#e7eaf3;
+  --fg-muted:#b7bfd3;
+  --border:#232a3b;
+  --brand:#7fb3ff;
+  --brand-600:#6aa2f0;
+  --brand-100:#17233b;
+  --brand-meta: color-mix(in srgb, var(--surface) 92%, #fff 8%);
 }
